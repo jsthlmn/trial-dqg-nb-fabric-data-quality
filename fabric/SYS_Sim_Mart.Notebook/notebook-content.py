@@ -38,3 +38,14 @@ print(f"[{vl.ENV_NAME}] {SOURCE_TABLE} -> {TARGET_TABLE} : {df.count()} rows")
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
+
+# CELL ********************
+
+print("test")
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }

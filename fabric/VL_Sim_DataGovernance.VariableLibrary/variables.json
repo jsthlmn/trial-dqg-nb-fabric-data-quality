@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/variables/1.0.0/schema.json",
+  "variables": [
+    {
+      "name": "ENV_NAME",
+      "note": "",
+      "type": "String",
+      "value": "DEV"
+    },
+    {
+      "name": "DG_WORKSPACE_NAME",
+      "note": "",
+      "type": "String",
+      "value": "SIM_DEV_WS_P_DATAGOVERNANCE"
+    },
+    {
+      "name": "LH_DATAGOVERNANCE_NAME",
+      "note": "",
+      "type": "String",
+      "value": "SILVER_LH_DATAGOVERNANCE"
+    },
+    {
+      "name": "LH_METADATAMART_NAME",
+      "note": "",
+      "type": "String",
+      "value": "SILVER_LH_METADATAMART"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "SYS_Sim_Mart"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "78603d77-a81f-b34a-4314-f6636624ab24"
+  }
+}

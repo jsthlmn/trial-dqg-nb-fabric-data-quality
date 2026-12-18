@@ -1,0 +1,14 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/valueSet/1.0.0/schema.json",
+  "name": "PROD",
+  "variableOverrides": [
+    {
+      "name": "ENV_NAME",
+      "value": "PROD"
+    },
+    {
+      "name": "DG_WORKSPACE_NAME",
+      "value": "SIM_PROD_WS_P_DATAGOVERNANCE"
+    }
+  ]
+}
